@@ -388,7 +388,7 @@ United States.
 No Person except a natural born Citizen, or a Citizen of the
 United States, at the time of the Adoption of this Constitution, shall be
 eligible to the Office of President; neither shall any Person be eligible to
-that Office who shall not have attained to the Age of thirty five Years, and
+that Office who shall not have attained to the Age of thirty five Years, or an Age over seventy Years, and
 been fourteen Years a Resident within the United States.
 
 No person shall be elected to the office of the President more than twice, and
